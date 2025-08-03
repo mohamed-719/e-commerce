@@ -1,0 +1,629 @@
+.new {
+    width: 100%;
+    height: 1000px;
+}
+/* Start Global Rules */
+* {
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+body {
+    font-family: 'Montserrat', 'Montserrat Alternates', sans-serif;
+}
+
+
+.container {
+    padding-left: 15px;
+    padding-right: 15px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Small screens */
+@media (min-width:768px) {
+    .container {
+        width: 750px;
+    }
+}
+
+/* Meddium Screens */
+@media (min-width:992px) {
+    .container {
+        width: 970px;
+    }
+}
+
+/* Large Screens */
+@media (min-width:1200px) {
+    .container {
+        width: 1170px;
+    }
+}
+
+/* End Global Rules */
+/* Start Header */
+.header .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 40px;
+}
+.header .container .links {
+    position: relative;
+    display: contents;
+    background-color: transparent;
+}
+.header .container .links ul {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 0;
+}
+
+.header .container .links li{
+    list-style: none;
+    margin: 0 20px;
+}
+
+.header .container .links a {
+    text-decoration: none;
+    color: #000;
+    font-weight: 500;
+    
+    cursor: pointer;
+}
+.header .container .links a:hover {
+    color: #808080;
+    transition:  0.3s ease-in-out;
+}
+.header .container .links .icon {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+}
+.header .container .links .icon i {
+    font-size: 20px;
+    color: #000;
+    margin-right: 20px;
+}
+/* End Header */
+
+/* start landing page */
+.landing .container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    overflow: hidden;
+}
+.landing .container .landing-content {
+    display: flex;
+    padding: 20px;
+}
+.landing .container .one {
+        display: flex;
+        align-items: center;
+        flex-direction: row;
+        
+    width: 40%;
+}
+.landing .container .one {
+        flex: 0 0 400px;
+        align-items: flex-start;
+        flex-direction: column;
+}
+.landing .container .two {
+    display: flex;
+    overflow: hidden;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    width: 60%;
+
+}
+.landing .container .landing-content h1 {
+    font-size: 50px;
+    font-weight: 700;
+    color: #000;
+    margin-bottom: 20px;
+}
+.landing .container .landing-content p {
+    font-size: 20px;
+    color: #808080;
+    margin-bottom: 30px;
+}
+.landing .container .landing-content .btn {
+    display: inline-block;
+    padding: 25px 40px;
+    background-color: #000;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 20px;
+}
+.landing .container .landing-content .image {
+    width: 102px;
+        height: 100%;
+        position: relative;
+        background-color: rgb(227, 229, 229);
+}
+
+.landing .container .landing-content .img-force {
+    width: 74px;
+    right: 47%;
+    top: 12%;
+}
+.landing .container .landing-content .cover {
+    width: 90%;
+    background-image: url(../images/Rectangle-1.png);
+    background-size: cover;
+    background-position: center;
+    position: top;
+    padding-left: 126px;
+    padding-right: 50px;
+    z-index: -1;
+}
+.landing .container .landing-content .cover .image {
+    width: 100%;
+    height: 100%;
+}
+
+
+.landing .container .landing-content .cover div img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.landing .container .landing-content .cover .text {
+    text-align: center;
+
+}
+.landing .container .landing-content .cover h3 {
+        font-size: 20px;
+            font-weight: 600;
+}
+.landing .container .landing-content .shoes {
+    top: 50%;
+    left: 50%;
+    width: 400px;
+    height: 400px;
+}
+
+/* end Landing Page */
+/*   brand start  */
+.brand {
+    margin-bottom: 100px;
+}
+.brand .container {
+    background-color: #000;
+    height: 150px;
+    position: relative;
+    display: flex;
+}
+.brand .container .brand-content {
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+}
+.brand .container .brand-content .brand-images {
+    display: flex;
+}
+.brand .container .brand-content .brand-images img {
+    width: 100px;
+    height: 100px;
+    margin: 0 23px;
+}
+.brand .container .brand-content .brand-images .ajio {
+width: 120px;
+    height: 40px;
+    margin-top: 25px;
+}
+
+/* brand end */
+/* Most popular products start  */
+.most-popular .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: row;
+}
+/* .most-popular .container::before {
+    background-image: url(../images/arrow-down.png);
+    background-color: #000;
+    width: 50px;
+    height: 50px;
+    top: 0;
+} */
+ .most-popular .container .popular-products .img-product {
+    width: 200px;
+    height: 200px;
+    position: absolute;
+    object-fit: cover;
+}
+ .most-popular .container .popular-products {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    
+ }
+  .most-popular .container .popular-products .product{
+    padding: 47px 18px;
+        margin: 25px 25px;
+    display: flex;
+    flex-direction: column;
+        background-color: #DEDEDE;
+    border-radius: 15px;
+  }
+  .most-popular .container .popular-products .product > p {
+    margin-top: 150px;
+  }
+   .most-popular .container .popular-products .product> div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: row;
+}
+ .most-popular .container .popular-products .product>div>div img {
+    width: 30px;
+    height: 30px;
+    margin-right: 10px;
+}
+.most-popular .container div>div {
+    display: flex;
+}
+.most-popular .container div  div > span {
+    display: inline-block;
+    text-align: center;
+}
+.most-popular .container div div>span >h2{
+    font-weight: 400;
+        font-size: 27px;
+}
+.most-popular .container div >h2 {
+        font-weight: 600;
+            font-size: 40px;
+
+}
+.most-popular .container div div>span>img {
+    margin-top: 36px;
+        margin-right: 25px;}
+.most-popular .container  .btn {
+    display: inline-block;
+    padding: 25px 40px;
+    background-color: #000;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 20px;
+}
+
+/* Most popular products end  */
+/* Ready Section start */
+.ready .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: row;
+    margin-top: 150px;
+    margin-bottom: 100px;
+    background-color: #FD8B92;
+    color: white;
+
+}
+.ready .container .leg { 
+    position: relative;
+}
+.ready .container .leg >h2 {
+font-size: 248px;
+    position: absolute;
+    bottom: -258px;
+    left: -22px;
+    font-weight: 600;
+    color: #FFA1AD;
+    margin-bottom: 20px;
+}
+.ready .container .leg > img {
+width: 400px;
+    height: 554px;
+        object-fit: cover;
+        position: absolute;
+    bottom: -187px;
+            z-index: 1;
+}
+.ready .container .ready-content {
+margin-right: 50px;
+}
+.ready .container .ready-content > .btn{
+    background-color: white;
+    /* display: inline-block; */
+    color:#FFA1AD;
+    padding: 20px 30px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 20px;
+}
+.ready .container .ready-content div > img {
+    width: 100px;
+    height: 100px;
+}
+/* Ready Section end */
+/* best selling start */
+
+
+.best-selling-container .container {
+    width: 100%;
+        margin: 0 auto;
+        display: flex;
+        text-align: center;
+        flex-direction: column;
+}
+
+.best-selling-title {
+            font-weight: 600;
+    font-size: 40px;
+    color: #000;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.best-selling-list {
+    list-style: none;
+    display: flex;
+}
+
+.best-selling-list li {
+font-weight: 500;
+    padding: 20px 30px;
+    margin: 43px;
+    font-size: 16px;
+    color: #000;
+    border: 1px solid #000;
+}
+.best-selling-list li:hover {
+    background-color: #000;
+    color: #fff;
+    transition: 0.4s ease-in-out;
+}
+
+/* best selling end */
+/* Product selling start */
+.aricles {
+    position: relative;
+}
+
+.aricles .container {
+    display: grid;
+    gap: 40px;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+
+}
+
+.aricles .container .box {
+    background-color: white;
+    border-radius: 6px;
+    overflow: hidden;
+    transition: transform var(--main-transition), box-shadow var(--main-transition);
+    box-shadow: 0 2px 15px rgb(0 0 0 / 10%);
+}
+
+.aricles .container .box:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 2px 15px rgb(0 0 0 / 20%);
+}
+
+.aricles .container .box img {
+    margin-top: 50px;
+    width: 100%;
+    max-width: 100%;
+}
+
+.aricles .container .box .content {
+    padding: 20px;
+}
+
+.aricles .container .box .content h3 {
+    margin: 0;
+}
+
+.aricles .container .box .content p {
+    margin: 10px 0 0;
+    line-height: 1.5;
+    color: #777;
+
+}
+
+.aricles .container .box .info {
+    padding: 20px;
+    border-top: 1px solid #e6e6e7;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+
+.aricles .container .box .info i {
+    margin: 2px;
+}
+
+
+.spikes {
+    position: relative;
+}
+
+
+/* Product selling end */
+/* Client Testimonial start */
+.testimonial .container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin-top: 100px;
+}
+.client-estimonial-title { 
+            font-weight: 600;
+                font-size: 40px;
+                color: #000;
+                margin-bottom: 70px;
+                letter-spacing: 1px;
+}
+.testimonial-content {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.testimonial-box {
+   width: 100% ;
+   padding: 20px 40px;
+    background-color: #f9f9f9;
+    border-radius: 6px;
+    box-shadow: 0 2px 15px rgb(0 0 0 / 10%);
+    margin: 20px;
+    position: relative;
+}
+.testimonial-box > div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.testimonial-box  img {
+    width: 100px;
+    height: 100px;
+
+}
+.testimonial-box .contentoftestimonial {
+    flex-direction: column;
+    margin-left: 66px
+}
+/* Client Testimonial end */
+/* Client Testimonial end */
+/* start footer */
+.slick-footer {
+    background: black;
+    display: flex;
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-brand h1 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.footer-brand p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.5;
+    max-width: 400px;
+}
+
+.footer-divider {
+    height: 1px;
+    background: #e0e0e0;
+    margin: 30px 0;
+}
+
+.footer-newsletter h2 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.email-input {
+    display: flex;
+    gap: 10px;
+}
+
+.email-input input {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    flex: 1;
+    max-width: 300px;
+}
+
+.email-input button {
+    padding: 10px 20px;
+    background: #333;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.footer-links h2 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 8px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #666;
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    color: #333;
+}
+
+.footer-copyright {
+    flex: 1;
+    margin-top: 30px;
+    text-align: center;
+    color: #999;
+    font-size: 12px;
+}
+
+@media (max-width: 768px) {
+    .slick-footer {
+        text-align: center;
+    }
+
+    .footer-brand p {
+        margin: 0 auto;
+    }
+
+    .email-input {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .email-input input,
+    .email-input button {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .footer-links ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+}
+/* end footer */
